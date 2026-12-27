@@ -1,4 +1,4 @@
-<a href="https://www.linkedin.com/in/hxrdik-sachdeva"><img src="./assets/banner.svg" width="100%" alt="Hardik Sachdeva. RAG systems that cite their sources. CSE at DTU, co-head of Neural AI. Open to AI/ML and SDE internships, remote."></a>
+<a href="https://www.linkedin.com/in/hxrdik-sachdeva"><img src="./assets/banner.svg" width="100%" alt="Hardik Sachdeva. RAG systems that cite their sources. B.Tech CSE at DTU, class of 2029. Open to AI/ML and SDE internships, remote."></a>
 
 I'm a B.Tech Computer Science student at Delhi Technological University (DTU), class of 2029. I build retrieval systems that show where their answers come from, and the web apps around them.
 
@@ -12,18 +12,6 @@ I'm open to **paid remote internships** in software and AI/ML.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hxrdikk21/hxrdikk21/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/hxrdikk21/hxrdikk21/output/snake.svg" width="100%" alt="A snake eating my GitHub contribution graph">
 </picture>
-
-## Experience
-
-### Co-head · Neural AI, DTU's AI/ML society
-
-**`July 2026 – Present`** | Delhi, India
-
-- Built the **frontend** of the society's website and fixed its **backend**
-- Run regular **doubt sessions** for members
-- Led **recruitment interviews** for a panel of new members
-
-<img src="./assets/divider.svg" width="100%" alt="">
 
 ## Featured projects
 
